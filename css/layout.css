@@ -1,0 +1,309 @@
+/*=====================================================
+  EMILLY XV
+  LAYOUT
+======================================================*/
+
+/*==============================
+  BODY
+==============================*/
+
+body{
+    position: relative;
+    background: var(--color-bg-primary);
+    overflow-x: hidden;
+}
+
+/*==============================
+  MAIN
+==============================*/
+
+main{
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+}
+
+/*==============================
+  SECTION
+==============================*/
+
+section{
+    position: relative;
+    width: 100%;
+    padding: var(--section-padding) 0;
+}
+
+/*==============================
+  CONTAINER
+==============================*/
+
+.container{
+
+    width:min(100% - 2rem, var(--container-width));
+
+    margin-inline:auto;
+
+    position:relative;
+
+    z-index:var(--z-content);
+
+}
+
+/*==============================
+  GRID
+==============================*/
+
+.grid{
+    display:grid;
+}
+
+.grid-2{
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:3rem;
+
+}
+
+.grid-3{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:2rem;
+
+}
+
+.grid-4{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:2rem;
+
+}
+
+/*==============================
+  FLEX
+==============================*/
+
+.flex{
+    display:flex;
+}
+
+.flex-center{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+.flex-between{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+}
+
+.flex-column{
+
+    display:flex;
+
+    flex-direction:column;
+
+}
+
+/*==============================
+  WIDTH
+==============================*/
+
+.w-100{
+    width:100%;
+}
+
+.h-100{
+    height:100%;
+}
+
+/*==============================
+  SPACING
+==============================*/
+
+.mt-1{margin-top:var(--space-1);}
+.mt-2{margin-top:var(--space-2);}
+.mt-3{margin-top:var(--space-3);}
+.mt-4{margin-top:var(--space-4);}
+.mt-5{margin-top:var(--space-5);}
+.mt-6{margin-top:var(--space-6);}
+.mt-7{margin-top:var(--space-7);}
+.mt-8{margin-top:var(--space-8);}
+
+.mb-1{margin-bottom:var(--space-1);}
+.mb-2{margin-bottom:var(--space-2);}
+.mb-3{margin-bottom:var(--space-3);}
+.mb-4{margin-bottom:var(--space-4);}
+.mb-5{margin-bottom:var(--space-5);}
+.mb-6{margin-bottom:var(--space-6);}
+.mb-7{margin-bottom:var(--space-7);}
+.mb-8{margin-bottom:var(--space-8);}
+
+/*==============================
+  TEXT ALIGN
+==============================*/
+
+.text-center{
+    text-align:center;
+}
+
+.text-left{
+    text-align:left;
+}
+
+.text-right{
+    text-align:right;
+}
+
+/*==============================
+  POSITION
+==============================*/
+
+.relative{
+    position:relative;
+}
+
+.absolute{
+    position:absolute;
+}
+
+.fixed{
+    position:fixed;
+}
+
+/*==============================
+  DISPLAY
+==============================*/
+
+.hidden{
+    display:none !important;
+}
+
+.block{
+    display:block;
+}
+
+/*==============================
+  OVERFLOW
+==============================*/
+
+.overflow-hidden{
+    overflow:hidden;
+}
+
+/*==============================
+  HERO
+==============================*/
+
+.hero{
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+/*==============================
+  LAYERS
+==============================*/
+
+.layer{
+
+    position:absolute;
+
+    inset:0;
+
+    pointer-events:none;
+
+}
+
+.layer-content{
+
+    position:relative;
+
+    z-index:var(--z-content);
+
+}
+
+.layer-decoration{
+
+    z-index:var(--z-decoration);
+
+}
+
+.layer-particles{
+
+    z-index:var(--z-particles);
+
+}
+
+.layer-background{
+
+    z-index:var(--z-background);
+
+}
+
+/*==============================
+  MAX WIDTHS
+==============================*/
+
+.max-700{
+    max-width:700px;
+    margin-inline:auto;
+}
+
+.max-900{
+    max-width:900px;
+    margin-inline:auto;
+}
+
+.max-1100{
+    max-width:1100px;
+    margin-inline:auto;
+}
+
+/*==============================
+  DIVIDER
+==============================*/
+
+.divider{
+
+    width:120px;
+
+    height:2px;
+
+    background:var(--color-accent);
+
+    margin:2rem auto;
+
+    border-radius:999px;
+
+    box-shadow:var(--shadow-gold);
+
+}

@@ -1,0 +1,206 @@
+/*=====================================================
+  EMILLY XV
+  Wonderland Theme
+  Variables Globales
+======================================================*/
+
+:root {
+
+    /*==================================================
+      COLORES
+    ==================================================*/
+
+    /* Fondo */
+    --color-bg-primary: #0F1B2D;
+    --color-bg-secondary: #16263F;
+    --color-bg-tertiary: #1F3153;
+
+    /* Colores principales */
+    --color-primary: #355C9B;
+    --color-secondary: #B85C74;
+    --color-accent: #D4AF37;
+    --color-accent-light: #F5E6A8;
+
+    /* Texto */
+    --color-text: #FDFBF8;
+    --color-text-soft: rgba(253,251,248,.75);
+    --color-text-muted: rgba(253,251,248,.55);
+
+    /* Wonderland */
+    --color-heart: #8E1B1B;
+    --color-rose: #D64045;
+    --color-forest: #3A5A40;
+    --color-magic: #7B68EE;
+
+    /* Glass */
+    --glass-bg: rgba(255,255,255,.08);
+    --glass-border: rgba(255,255,255,.15);
+
+    /* Overlay */
+    --overlay-dark: rgba(0,0,0,.55);
+
+
+
+    /*==================================================
+      TIPOGRAFÍAS
+    ==================================================*/
+
+    --font-title: 'Cinzel', serif;
+    --font-name: 'Great Vibes', cursive;
+    --font-body: 'Poppins', sans-serif;
+
+
+
+    /*==================================================
+      TAMAÑOS DE TEXTO
+    ==================================================*/
+
+    --fs-xs: .75rem;
+    --fs-sm: .875rem;
+    --fs-md: 1rem;
+    --fs-lg: 1.25rem;
+    --fs-xl: 1.6rem;
+    --fs-2xl: 2.2rem;
+    --fs-3xl: 3rem;
+    --fs-4xl: 4rem;
+    --fs-5xl: 5.5rem;
+
+
+
+    /*==================================================
+      ESPACIADOS
+    ==================================================*/
+
+    --space-1: .25rem;
+    --space-2: .5rem;
+    --space-3: .75rem;
+    --space-4: 1rem;
+    --space-5: 1.5rem;
+    --space-6: 2rem;
+    --space-7: 3rem;
+    --space-8: 4rem;
+    --space-9: 6rem;
+
+
+
+    /*==================================================
+      BORDES
+    ==================================================*/
+
+    --radius-xs: 8px;
+    --radius-sm: 12px;
+    --radius-md: 18px;
+    --radius-lg: 24px;
+    --radius-xl: 40px;
+    --radius-circle: 50%;
+
+
+
+    /*==================================================
+      SOMBRAS
+    ==================================================*/
+
+    --shadow-xs: 0 2px 8px rgba(0,0,0,.15);
+
+    --shadow-sm: 0 8px 20px rgba(0,0,0,.25);
+
+    --shadow-md: 0 15px 35px rgba(0,0,0,.35);
+
+    --shadow-lg: 0 25px 60px rgba(0,0,0,.45);
+
+    --shadow-gold: 0 0 25px rgba(212,175,55,.45);
+
+    --shadow-magic: 0 0 35px rgba(123,104,238,.40);
+
+
+
+    /*==================================================
+      TRANSICIONES
+    ==================================================*/
+
+    --transition-fast: .25s ease;
+
+    --transition-normal: .45s ease;
+
+    --transition-slow: .9s ease;
+
+
+
+    /*==================================================
+      Z-INDEX
+    ==================================================*/
+
+    --z-background: 1;
+    --z-particles: 5;
+    --z-decoration: 10;
+    --z-content: 100;
+    --z-menu: 500;
+    --z-modal: 1000;
+    --z-loader: 9999;
+
+
+
+    /*==================================================
+      CONTENEDOR
+    ==================================================*/
+
+    --container-width: 1200px;
+
+    --section-padding: 100px;
+
+
+
+    /*==================================================
+      BOTONES
+    ==================================================*/
+
+    --button-height: 60px;
+    --button-radius: 40px;
+
+
+
+    /*==================================================
+      HEADER
+    ==================================================*/
+
+    --header-height: 90px;
+
+
+
+    /*==================================================
+      BLUR
+    ==================================================*/
+
+    --blur-light: 10px;
+    --blur-medium: 18px;
+    --blur-heavy: 30px;
+
+
+
+    /*==================================================
+      CUENTA REGRESIVA
+    ==================================================*/
+
+    --count-size: 95px;
+
+
+
+    /*==================================================
+      TARJETAS
+    ==================================================*/
+
+    --card-width: 350px;
+    --card-padding: 30px;
+
+
+
+    /*==================================================
+      ANIMACIONES
+    ==================================================*/
+
+    --float-distance: 15px;
+    --rotate-slow: 25s;
+    --rotate-medium: 12s;
+    --rotate-fast: 6s;
+
+}

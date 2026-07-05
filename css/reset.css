@@ -1,0 +1,241 @@
+/*=====================================================
+  EMILLY XV
+  CSS RESET
+======================================================*/
+
+/* Box Model */
+
+*,
+*::before,
+*::after{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* Scroll */
+
+html{
+    scroll-behavior:smooth;
+    overflow-x:hidden;
+}
+
+/* Body */
+
+body{
+
+    min-height:100vh;
+
+    overflow-x:hidden;
+
+    background:var(--color-bg-primary);
+
+    color:var(--color-text);
+
+    font-family:var(--font-body);
+
+    text-rendering:optimizeLegibility;
+
+    -webkit-font-smoothing:antialiased;
+
+    -moz-osx-font-smoothing:grayscale;
+
+    position:relative;
+
+}
+
+/* Selection */
+
+::selection{
+
+    background:var(--color-accent);
+
+    color:#000;
+
+}
+
+/* Images */
+
+img{
+
+    display:block;
+
+    max-width:100%;
+
+    height:auto;
+
+    user-select:none;
+
+    -webkit-user-drag:none;
+
+}
+
+/* SVG */
+
+svg{
+
+    display:block;
+
+}
+
+/* Links */
+
+a{
+
+    text-decoration:none;
+
+    color:inherit;
+
+}
+
+/* Lists */
+
+ul,
+ol{
+
+    list-style:none;
+
+}
+
+/* Buttons */
+
+button{
+
+    font:inherit;
+
+    color:inherit;
+
+    background:none;
+
+    border:none;
+
+    outline:none;
+
+    cursor:pointer;
+
+}
+
+/* Inputs */
+
+input,
+textarea,
+select{
+
+    font:inherit;
+
+    outline:none;
+
+    border:none;
+
+}
+
+/* Textarea */
+
+textarea{
+
+    resize:none;
+
+}
+
+/* Tables */
+
+table{
+
+    border-collapse:collapse;
+
+    border-spacing:0;
+
+}
+
+/* Headings */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6{
+
+    font-weight:normal;
+
+}
+
+/* Paragraph */
+
+p{
+
+    line-height:1.7;
+
+}
+
+/* iframe */
+
+iframe{
+
+    border:0;
+
+}
+
+/* Video */
+
+video{
+
+    display:block;
+
+    width:100%;
+
+}
+
+/* Canvas */
+
+canvas{
+
+    display:block;
+
+}
+
+/* Hidden */
+
+[hidden]{
+
+    display:none !important;
+
+}
+
+/* Scrollbar Chrome */
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:var(--color-bg-secondary);
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:var(--color-accent);
+
+    border-radius:50px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:var(--color-accent-light);
+
+}
+
+/* Firefox */
+
+*{
+
+    scrollbar-width:thin;
+
+    scrollbar-color:var(--color-accent) var(--color-bg-secondary);
+
+}

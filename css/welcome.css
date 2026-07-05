@@ -1,0 +1,259 @@
+/*=====================================================
+  EMILLY XV
+  WELCOME SCREEN
+======================================================*/
+
+/*==============================
+  CONTENEDOR PRINCIPAL
+==============================*/
+
+#welcome{
+
+    position:fixed;
+
+    inset:0;
+
+    width:100%;
+
+    height:100vh;
+
+    overflow:hidden;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:
+        radial-gradient(circle at top,
+        #24395d 0%,
+        #16263F 35%,
+        #0F1B2D 100%);
+
+    z-index:9999;
+
+}
+
+/*==============================
+  OVERLAY
+==============================*/
+
+.welcome-overlay{
+
+    position:absolute;
+
+    inset:0;
+
+    background:rgba(0,0,0,.25);
+
+}
+
+/*==============================
+  CONTENT
+==============================*/
+
+.welcome-content{
+
+    position:relative;
+
+    z-index:100;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+}
+
+/*==============================
+  MONOGRAMA
+==============================*/
+
+.welcome-monogram{
+
+    width:120px;
+
+    height:120px;
+
+    border-radius:50%;
+
+    border:2px solid rgba(212,175,55,.4);
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    margin-bottom:35px;
+
+    backdrop-filter:blur(12px);
+
+    background:rgba(255,255,255,.05);
+
+    box-shadow:
+
+        0 0 40px rgba(212,175,55,.15),
+
+        inset 0 0 25px rgba(255,255,255,.05);
+
+}
+
+.welcome-monogram span{
+
+    font-family:var(--font-title);
+
+    font-size:54px;
+
+    color:var(--color-accent);
+
+}
+
+/*==============================
+  TITULO
+==============================*/
+
+.welcome-content h1{
+
+    font-family:var(--font-title);
+
+    font-size:48px;
+
+    font-weight:600;
+
+    color:white;
+
+    line-height:1.3;
+
+    max-width:800px;
+
+}
+
+.welcome-content h1 span{
+
+    display:block;
+
+    margin-top:10px;
+
+    color:var(--color-accent);
+
+    font-size:58px;
+
+    font-family:var(--font-name);
+
+    font-weight:normal;
+
+}
+
+/*==============================
+  TEXTO
+==============================*/
+
+.welcome-content p{
+
+    margin-top:30px;
+
+    max-width:650px;
+
+    color:rgba(255,255,255,.8);
+
+    font-size:20px;
+
+    line-height:1.9;
+
+}
+
+/*==============================
+  PUERTA
+==============================*/
+
+.door{
+
+    position:relative;
+
+    width:360px;
+
+    height:520px;
+
+    margin:70px auto;
+
+    display:flex;
+
+    perspective:1600px;
+
+}
+
+/*==============================
+  LUZ
+==============================*/
+
+.door-light{
+
+    position:absolute;
+
+    inset:0;
+
+    background:
+
+    radial-gradient(circle,
+    rgba(255,228,150,.85),
+    rgba(255,228,150,.15),
+    transparent 80%);
+
+    filter:blur(30px);
+
+    opacity:.25;
+
+    animation:pulseLight 4s ease-in-out infinite;
+
+}
+
+/*==============================
+  HOJAS
+==============================*/
+
+.door-left,
+.door-right{
+
+    width:50%;
+
+    height:100%;
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+.door-panel{
+
+    position:absolute;
+
+    inset:0;
+
+    border:5px solid #51351D;
+
+    border-radius:8px;
+
+    background:
+    linear-gradient(
+        90deg,
+        #4b2c16,
+        #6d4723,
+        #5a381b);
+
+    box-shadow:
+
+    inset 0 0 35px rgba(0,0,0,.45),
+
+    inset 0 0 5px rgba(255,255,255,.15),
+
+    0 15px 40px rgba(0,0,0,.45);
+
+}

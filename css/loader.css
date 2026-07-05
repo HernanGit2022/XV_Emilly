@@ -1,0 +1,101 @@
+/*=====================================================
+  EMILLY XV
+  LOADER
+======================================================*/
+
+#loader{
+
+    position:fixed;
+
+    inset:0;
+
+    background:#081321;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    z-index:99999;
+
+    transition:opacity .8s ease,
+               visibility .8s ease;
+
+}
+
+#loader.hidden{
+
+    opacity:0;
+
+    visibility:hidden;
+
+}
+
+/*==============================*/
+
+.loader-content{
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+}
+
+/*==============================*/
+
+.loader-ring{
+
+    width:120px;
+
+    height:120px;
+
+    border-radius:50%;
+
+    border:3px solid rgba(255,255,255,.08);
+
+    border-top:3px solid var(--color-accent);
+
+    animation:loaderSpin 2s linear infinite;
+
+}
+
+/*==============================*/
+
+.loader-logo{
+
+    position:absolute;
+
+    width:120px;
+
+    height:120px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-family:var(--font-title);
+
+    color:var(--color-accent);
+
+    font-size:42px;
+
+}
+
+/*==============================*/
+
+.loader-text{
+
+    margin-top:35px;
+
+    color:white;
+
+    letter-spacing:2px;
+
+    opacity:.75;
+
+}
